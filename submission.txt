@@ -1,0 +1,6 @@
+ONE FORMULA, SAME FACE
+CHARACTER: Aria Valen, 28, cyberpunk photographer; oval face, high cheekbones, almond eyes, amber irises, thin arched brows, small nose, full lips, faint scar above right brow; shoulder-length neon-blue bob, side bangs; matte black jacket with silver circuit embossing, dark cargo pants, silver utility belt, matte boots, metallic eyeliner.
+LIGHT: soft 3-point key, gentle rim light, neutral background #202020.
+TEMPLATE: "[CHARACTER] | Scene: {scene} | Mood: {mood} | Time: {time} | Shot: 85mm f/1.4, shallow depth of field, cinematic grade, 4K"
+CHECKLIST: reuse CHARACTER word-for-word; fill only scene/mood/time; never change lighting words; comma-separated attributes, no extra facial adjectives; end with lens + resolution tags.
+PROOF: 1) Rainy neon market, holo stalls, wet pavement — mysterious, night. 2) Sunrise rooftop garden, chrome roses in fog — calm, dawn. 3) Abandoned subway tunnel, flickering emergency lights, graffiti wall — tense, dusk.
